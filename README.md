@@ -2,6 +2,11 @@
 
 An interactive Streamlit web application built for business managers to diagnose e-commerce profitability drivers, reconcile revenue-to-contribution-profit waterfalls, simulate what-if operational and pricing interventions, and run goal-seeking analysis.
 
+## Live Application & Repository
+
+- **Live Streamlit App:** https://qm-agentic-ai-assignment.streamlit.app/
+- **GitHub Repository:** https://github.com/Viserion-7/Project
+
 ## Runtime & Environment
 
 - **Tested Python Version (Local & Cloud Deployment):** Python **3.13** (`3.13.17`)
